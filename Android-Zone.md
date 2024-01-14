@@ -1,8 +1,8 @@
 #### Instruction
 
 * Setup instruction
-    * [Android 12](#)
-    * [Android 13](#)
+    * [Android 12](https://github.com/MayQueenTechCommunity/PANZER-PLUS/wiki/Android-12)
+    * [Android 13](https://github.com/MayQueenTechCommunity/PANZER-PLUS/wiki/Android-13)
  
 ----
 #### Demo Image
