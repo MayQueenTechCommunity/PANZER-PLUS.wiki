@@ -1,7 +1,7 @@
 #### Instruction
 
 * Setup instruction
-    * [Kirkstone](#)
+    * [Kirkstone](https://github.com/MayQueenTechCommunity/PANZER-PLUS/wiki/Yocto-Kirkstone)
  
 ----
 #### Demo Images
