@@ -3,8 +3,6 @@
 ![](https://img.shields.io/badge/Release-v12.0.0-green.svg)
 ![](https://img.shields.io/badge/License-GPL3.0-orange.svg)
 
-forked from IEI ARM Community github and did modification
-
 ****
 ## Software Specifications
 |Feature||
@@ -20,7 +18,7 @@ forked from IEI ARM Community github and did modification
 ****
 ## Flashing images
 
-Press the download link of demo image from Yocto zone, Or compiled our source code from github to generate image file.
+Press the download link of demo image from Android zone, Or compiled our source code from github to generate image file.
 
 Preparing UUU tool which can download from NXP official [github](https://github.com/NXPmicro/mfgtools/releases), recommended version is V1.4.193
 
