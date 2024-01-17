@@ -27,8 +27,7 @@ Gstreamer 1.20.3.imx
 ****
 ## Flashing images
 
-Contact sales contact window to get zip file of image: <sales@ieiworld.com>
-Or compiled our source code from github to generate image file.
+Press the download link of demo image from Yocto zone, Or compiled our source code from github to generate image file.
 
 If you want to flashing image using uuu tool, preparing UUU tool which can download from NXP official [github](https://github.com/NXPmicro/mfgtools/releases), recommended version is V1.4.193
 
@@ -123,9 +122,9 @@ Source the compile relative commands:
     For WAFER-IMX8MP
     $ DISTRO=fsl-imx-xwayland MACHINE=wafer-imx8mp source iei-imx-setup-release.sh -b build-xwayland-wafer-imx8mp
 
-Get the IEI WiFi firmware (optional):
+Get the WiFi firmware (optional):
 
-    please contact IEI sales <sales@ieiworld.com> to get zip file first.
+    please contact MayQueen sales <sales@mayqueentech.com> to get zip file first.
     
     $ cp <source folder>/linux-firmware-iei.zip <source code>/sources/meta-iei-imx-bsp/
     $ cd <source code>/sources/meta-iei-imx-bsp/
