@@ -16,12 +16,6 @@
 |Audio support format|WAV, MP3, AAC|
 
 
-
-weston 10.0.1.imx
-wayland 1.25.imx
-GPU 6.4.3.p4.6
-Gstreamer 1.20.3.imx
-
 ****
 ## Flashing images
 
@@ -124,15 +118,15 @@ Get the WiFi firmware (optional):
 
     please contact MayQueen sales <sales@mayqueentech.com> to get zip file first.
     
-    $ cp <source folder>/linux-firmware-iei.zip <source code>/sources/meta-iei-imx-bsp/
+    $ cp <source folder>/linux-firmware-mq.zip <source code>/sources/meta-iei-imx-bsp/
     $ cd <source code>/sources/meta-iei-imx-bsp/
-    $ unzip linux-firmware-iei.zip
+    $ unzip linux-firmware-mq.zip
     $ mkdir -p recipes-kernel/linux-firmware
-    $ mv linux-firmware-iei.bb files recipes-kernel/linux-firmware/
+    $ mv linux-firmware-mq.bb files recipes-kernel/linux-firmware/
     
     In order to add firmware files to rootfs, please add configuration to conf file:
     $ vim conf/machine/wafer-imx8mp.conf
-    Add "linux-firmware-iei " to "IMAGE_INSTALL:append" variable and save the file.
+    Add "linux-firmware-mq " to "IMAGE_INSTALL:append" variable and save the file.
 
 For a full build:
 
@@ -183,12 +177,11 @@ Please adapt gpioinfo, gpioset and gpioget to test GPIO configuration
 
 GPIO layout as follows figures:
 
-![dual-ethernet-1](images/ANDROID_12/gpio-1.png)
+![image](https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/09c5bf84-3d3d-4a1b-b82e-be930ef11ea9)
 
 Also can use JP2's pin-6 as GND.
 
-![dual-ethernet-1](images/ANDROID_12/gpio-2.png)
-
+![image](https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/1eaeec2e-be68-41d3-a01f-be9a7be6994a)
 
 |GPIO Name| GPIO number|
 |---|---|
