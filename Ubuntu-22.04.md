@@ -183,12 +183,11 @@ Please adapt gpioinfo, gpioset and gpioget to test GPIO configuration
 
 GPIO layout as follows figures:
 
-![dual-ethernet-1](images/ANDROID_12/gpio-1.png)
+![image](https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/09c5bf84-3d3d-4a1b-b82e-be930ef11ea9)
 
 Also can use JP2's pin-6 as GND.
 
-![dual-ethernet-1](images/ANDROID_12/gpio-2.png)
-
+![image](https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/1eaeec2e-be68-41d3-a01f-be9a7be6994a)
 
 |GPIO Name| GPIO number|
 |---|---|
