@@ -1,7 +1,7 @@
 #### Instruction
 
 * Setup instruction
-    * [22.04](#)
+    * [22.04](https://github.com/MayQueenTechCommunity/PANZER-PLUS/wiki/Ubuntu-22.04)
  
 ----
 #### Demo Images
