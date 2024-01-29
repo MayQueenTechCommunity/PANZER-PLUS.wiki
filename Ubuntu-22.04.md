@@ -124,11 +124,11 @@ Get the WiFi firmware (optional):
 
     please contact MayQueen sales <sales@mayqueentech.com> to get zip file first.
     
-    $ cp <source folder>/linux-firmware-iei.zip <source code>/sources/meta-iei-imx-bsp/
+    $ cp <source folder>/linux-firmware-mq.zip <source code>/sources/meta-iei-imx-bsp/
     $ cd <source code>/sources/meta-iei-imx-bsp/
     $ unzip linux-firmware-mq.zip
     $ mkdir -p recipes-kernel/linux-firmware
-    $ mv linux-firmware-iei.bb files recipes-kernel/linux-firmware/
+    $ mv linux-firmware-mq.bb files recipes-kernel/linux-firmware/
     
     In order to add firmware files to rootfs, please add configuration to conf file:
     $ vim conf/machine/wafer-imx8mp.conf
