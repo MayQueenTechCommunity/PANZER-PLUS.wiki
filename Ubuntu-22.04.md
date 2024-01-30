@@ -18,12 +18,6 @@
 |Kernel|5.15.71|
 
 
-
-weston 10.0.1.imx
-wayland 1.25.imx
-GPU 6.4.3.p4.6
-Gstreamer 1.20.3.imx
-
 ****
 ## Flashing images
 
