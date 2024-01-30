@@ -9,6 +9,7 @@
 |---|---|
 |System|Kirkstone 4.0 LTS|
 |Display|Weston Desktop 10.0.1 <br> Wayland fraemwork 1.25 <br> GPU acceleration 6.4.3.p4.6 <br> VPU Gstreamer 1.20.3|
+|Browser|Chromium-ozone-wayland 101.0.4951.54|
 |Wireless|WiFi6 STA/AP mode<br> WiFi Concurrent mode<br> Bluetooth BR/EDR<br> Bluetooth LE|
 |Nerual Network|CPU: OpenCV-Caffe, Pytorch<br> NPU with NN-Streamer:Tensorflow-Lite|
 |Featured functions|Normal/QT5 toolchain, LVGL library, libgpiod|
@@ -260,7 +261,7 @@ If users have application development requirement on Yocto, please issue command
     After compiling and boot up into system, issue command to run LVGL demo
     sh-5.1# lvgl-demo
 
-![lvgl-1](https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/6f2b4de1-e06c-44cd-a8d0-45be1747a31e)
+![lvgl-1](https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/13f0fdf5-ea12-4524-b426-cde7e070b416)
 
 ### Enable QT6 Graphic library for GUI base apps design (Licensed way)
 
