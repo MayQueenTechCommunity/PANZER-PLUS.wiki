@@ -158,15 +158,15 @@ Step 2. Checking OTA folder inside the release image zip file, should be contain
 Step 3. Run the script, it will push OTA upgrade file to the target device.
 Step 4. Click to run SystemUpdaterSample on the target
 
-![ota-1](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/images/ANDROID_12/ota-1.png?raw=true)
+<img width="640" alt="ota-1" src="https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/fd2e000e-a05f-4690-9ce6-319edb72345a">
 
 Step 5. If everything described above gets executed correctly, you'll see as follows:
 
-![ota-2](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/images/ANDROID_12/ota-2.png?raw=true)
+![ota-2](https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/ffbf1633-b43f-4383-b8cb-46c627dd007e)
 
 Step 6. Click on "APPLY" and choose "OK" 
 
-![ota-3](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/images/ANDROID_12/ota-3.png?raw=true)
+![ota-3](https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/62b86453-62bf-49a3-a634-fd088d0dff30)
 
 Step 7. After the process finishes, reboot the target and the OTA upgrade is finished 
 NOTE: The "RESET" button is for restoring the update not for rebooting the machine. 
