@@ -14,6 +14,8 @@
 |Featured functions|Normal/QT5 toolchain, LVGL library, libgpiod|
 |Video support format|MP4, AVI, MKV, WEBM, 3gp|
 |Audio support format|WAV, MP3, AAC|
+|U-boot|2022.04|
+|Kernel|5.15.71|
 
 
 ****
