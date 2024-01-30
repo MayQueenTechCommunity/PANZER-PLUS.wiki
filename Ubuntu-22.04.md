@@ -9,6 +9,7 @@
 |---|---|
 |System|Ubuntu 22.04 LTS|
 |Display|Gnome Desktop 43 <br> XWayland framework 1.25 <br> GPU acceleration 6.4.3.p4.6 <br> VPU Gstreamer 1.20.3|
+|Browser|Chromium-x11 101.0.4951.54|
 |Wireless|WiFi6 STA/AP mode <br> Bluetooth BR/EDR<br> Bluetooth LE|
 |Nerual Network|NPU with NN-Streamer:Tensorflow-Lite|
 |Featured functions|apt-get source list, libgpiod|
