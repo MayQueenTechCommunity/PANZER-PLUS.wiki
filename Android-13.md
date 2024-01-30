@@ -15,6 +15,8 @@
 |Featured APPs|UART demo<br> GPIOD demo<br> F-Droid APP store |
 |Video support format|MP4, AVI, MKV, WEBM, 3gp|
 |Audio support format|WAV, MP3, AAC (EAC3 need install plug-in apk)|
+|U-boot|2022.04|
+|Kernel|5.15.71|
 
 ****
 ## Flashing images
