@@ -260,8 +260,7 @@ If users have application development requirement on Yocto, please issue command
     After compiling and boot up into system, issue command to run LVGL demo
     sh-5.1# lvgl-demo
 
-![lvgl-1](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/images/YOCTO_4/lvgl-1.png?raw=true)
-
+![lvgl-1](https://github.com/MayQueenTechCommunity/PANZER-PLUS/assets/37318315/6f2b4de1-e06c-44cd-a8d0-45be1747a31e)
 
 ### Enable QT6 Graphic library for GUI base apps design (Licensed way)
 
