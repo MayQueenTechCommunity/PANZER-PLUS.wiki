@@ -9,7 +9,7 @@
 |---|---|
 |System|A/B partitions<br> OTA Updater<br> Device Tree Overlay using AVB 3.0|
 |Security|Fully SELinux enabled<br> File-Based Encryption (FBE)|
-|Browser|Webview 91.0.4472.114|
+|Browser|Android Webview 91.0.4472.114|
 |Wireless|WiFi6 STA/AP mode<br> WiFi Concurrent mode<br> WiFi Direct P2P mode <br>Bluetooth BR/EDR<br> Bluetooth LE|
 |Nerual Network|CPU<br> NPU|
 |Featured APPs|UART demo<br> GPIOD demo<br> |
