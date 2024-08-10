@@ -2,6 +2,7 @@
 
 * Setup instruction
     * [Kirkstone](https://github.com/MayQueenTechCommunity/PANZER-PLUS/wiki/Yocto-Kirkstone)
+    * [Scarthgap](https://github.com/MayQueenTechCommunity/PANZER-PLUS/wiki/Yocto-Scarthgap)
  
 ----
 #### Demo Images
