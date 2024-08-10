@@ -12,7 +12,7 @@
 |Browser|Chromium-ozone-wayland 101.0.4951.54|
 |Wireless|WiFi6 STA/AP mode<br> WiFi Concurrent mode<br> Bluetooth BR/EDR<br> Bluetooth LE|
 |Nerual Network|CPU: OpenCV-Caffe, Pytorch<br> NPU with NN-Streamer:Tensorflow-Lite|
-|Featured functions|Normal/QT5 toolchain, LVGL library, libgpiod|
+|Featured functions|Normal/QT6 toolchain, LVGL library, libgpiod|
 |Video support format|MP4, AVI, MKV, WEBM, 3gp|
 |Audio support format|WAV, MP3, AAC|
 |U-boot|2022.04|
