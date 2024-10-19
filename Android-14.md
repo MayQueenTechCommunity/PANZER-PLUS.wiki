@@ -144,8 +144,6 @@ There's two scenarios to define dual ethernet status:
    If you have LAN network requirement, in Android 13 configuration, eth1 is WAN port for DHCP used, eth1 is LAN port which can assign IP to the connected devices dynamically such as PC, notebook or another WAFER-IMX8MP like a daisy chain network.
 
 
-![13-dual-ethernet-1](images/ANDROID_13/dual-ethernet-1.png)
-
 If adapt 1x WAN port and 1x LAN port structure, please enabling the "ethernet tethering" option in Setting page as above figure, it will start a DHCP server and assign IP to the target device which connected LAN port. Note that the WAN port must be eth1 and LAN port must be eth0.
 
 ### OTA update
