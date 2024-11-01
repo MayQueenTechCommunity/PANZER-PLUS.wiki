@@ -7,8 +7,7 @@
 ----
 #### Demo Images
  
-|                         Version                         |                 Runtime Image                                  |
-| :----------------------------------------------------------: | :----------------------------------------------------------- |
-| Kirkstone | [Standard](https://www.dropbox.com/scl/fi/ru19hyj316m5ms2pyedgg/B643-040-R001.zip?rlkey=z2wjewdeomu0vetmht3sdi5p5&dl=0) |
-| Scarthgap | [Standard](https://www.dropbox.com/scl/fi/uthv08ytywjmhpwozeckl/B643-YOCTO-050-R001.zip?rlkey=lgdd5qn0mmcx1vhslgst273do&st=gd29gmko&dl=0) |
-
+| OS Version | Runtime Image  |Image Version | Date|
+| :--------------: | :--------------- | :----- | :-----|
+| Kirkstone | [Standard](https://www.dropbox.com/scl/fi/ru19hyj316m5ms2pyedgg/B643-040-R001.zip?rlkey=z2wjewdeomu0vetmht3sdi5p5&dl=0) | R001 | 12/18/2023 |
+| Scarthgap | [Standard](https://www.dropbox.com/scl/fi/uthv08ytywjmhpwozeckl/B643-YOCTO-050-R001.zip?rlkey=lgdd5qn0mmcx1vhslgst273do&st=gd29gmko&dl=0) | R001 | 08/21/2024 |
