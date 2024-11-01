@@ -6,7 +6,7 @@
 ----
 #### Demo Images
  
-|                         Version                         |                 Runtime Image                                  |
-| :----------------------------------------------------------: | :----------------------------------------------------------- |
-| 22.04 | [Standard](https://www.dropbox.com/scl/fi/14tqkife0o0gutnsdoa9h/WAFER-IMX8MP_UBUNTU-2204_R001-DEMO.zip?rlkey=ev1877mbgqya9ak1qhhiti5ue&dl=0) |
-| 24.04 | Coming soon |
+| OS Version | Runtime Image  |Image Version | Date|
+| :--------------: | :--------------- | :----- | :-----|
+| 22.04 | [Standard](https://www.dropbox.com/scl/fi/7e3g968mn7uamyzwv56pb/B643-UBUNTU-2204-R003.zip?rlkey=94qeglnu72q1ebkf639yzsxb5&st=3w6dl979&dl=0) | R003 | 07/19/2024 |
+| 24.04 | Coming soon | | |
