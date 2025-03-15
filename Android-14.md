@@ -1,4 +1,4 @@
-# Android 13 Instruction for the PANZER-PLUS
+# Android 14 Instruction for the PANZER-PLUS
 
 ![](https://img.shields.io/badge/Release-v14.0.0-green.svg)
 ![](https://img.shields.io/badge/License-GPL3.0-orange.svg)
