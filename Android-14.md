@@ -13,6 +13,7 @@
 |Gateway|Dual Ethernet with WAN x 1, LAN x 1|
 |Wireless|WiFi6 STA/AP mode<br> WiFi Concurrent mode<br> WiFi Direct P2P mode <br>Bluetooth BR/EDR<br> Bluetooth LE|
 |Nerual Network|CPU<br> NPU|
+|USB Storage Format| EXT4, FAT, EXFAT, **NTFS**|
 |Featured APPs|UART demo<br> GPIOD demo<br> F-Droid APP store <br> NTFS format for usb disk <br> MicroG FCM API  |
 |OTA| System Update engine <br> Across version update|
 |Video support format|MP4, AVI, MKV, WEBM, 3gp|
