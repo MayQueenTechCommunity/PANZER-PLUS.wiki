@@ -1,4 +1,4 @@
-# Android 13 Instruction for the WAFER-IMX8MP
+# Android 13 Instruction for the PANZER-PLUS
 
 ![](https://img.shields.io/badge/Release-v13.0.0-green.svg)
 ![](https://img.shields.io/badge/License-GPL3.0-orange.svg)
@@ -34,7 +34,7 @@ Extract the zip file of the archive.
 Preparing a USB type-C cable, connect to the target board from host PC.
   
 ### Step 3
-Reboot into "Serial Download Mode": press `SW3` download key and click `SW2` reset key on WAFER-IMX8MP (or plug-in the power adapter), then board will go to Serial Download Mode.
+Reboot into "Serial Download Mode": press `SW3` download key and click `SW2` reset key on PANZER-PLUS (or plug-in the power adapter), then board will go to Serial Download Mode.
 
 ### Step 4
 Host PC side should be got board information for download mode, then you can issue commands to flash images in image folder which extract zip file one
@@ -100,7 +100,7 @@ Or adapt Docker Container based compile environment (Optional)
 
 Source the compile relative commands:
 
-    For WAFER-IMX8MP with BROADCOM WIFI6 module
+    For PANZER-PLUS with BROADCOM WIFI6 module
     $ source cookers/env.bash.imx8.imx8mp-b643-ppc
 
 Get the NXP restricted extra packages (recommended):
@@ -140,7 +140,7 @@ There's two scenarios to define dual ethernet status:
    
 3. 1x WAN port, 1x LAN port
 
-   If you have LAN network requirement, in Android 13 configuration, eth1 is WAN port for DHCP used, eth1 is LAN port which can assign IP to the connected devices dynamically such as PC, notebook or another WAFER-IMX8MP like a daisy chain network.
+   If you have LAN network requirement, in Android 13 configuration, eth1 is WAN port for DHCP used, eth1 is LAN port which can assign IP to the connected devices dynamically such as PC, notebook or another PANZER-PLUS like a daisy chain network.
 
 If adapt 1x WAN port and 1x LAN port structure, please enabling the "ethernet tethering" option in Setting page as above figure, it will start a DHCP server and assign IP to the target device which connected LAN port. Note that the WAN port must be eth1 and LAN port must be eth0.
 
@@ -220,7 +220,7 @@ If setting one pin as output pin, please use SET function only, DON'T use GET af
 ##### Overlay table
 |Platform|overlay function|overlay name|
 |---|---|---|
-|WAFER-IMX8MP|Disabling overlay<br>TQ101AJ02 10.1" MIPI-DSI panel<br>RS422<br>RS485|no_overlay<br>dsi-tq101aj02<br>uart-rs422<br>uart-rs485|
+|PANZER-PLUS|Disabling overlay<br>TQ101AJ02 10.1" MIPI-DSI panel<br>RS422<br>RS485|no_overlay<br>dsi-tq101aj02<br>uart-rs422<br>uart-rs485|
 
 Step 1. Boot up into u-boot prompt (press any key when u-boot is counting down) using debug console
 
